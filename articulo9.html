@@ -1,0 +1,831 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cuando sabemos que alguien va a morir | Lic. Diego Valenzuela</title>
+
+  <meta name="description" content="Una reflexión sobre la angustia, la espera y el dolor de acompañar a alguien que está próximo a morir. Por el Lic. Diego Valenzuela, psicólogo.">
+
+  <meta name="author" content="Lic. Diego Valenzuela">
+
+  <link rel="canonical" href="https://diegoeval.github.io/Psicologia-online/articulo9.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cuando sabemos que alguien va a morir">
+  <meta property="og:description" content="Una reflexión sobre la angustia, la espera y el dolor de acompañar a alguien que está próximo a morir.">
+  <meta property="og:url" content="https://diegoeval.github.io/Psicologia-online/articulo9.html">
+  <meta property="og:image" content="imagen-articulo9.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --verde: #52796f;
+      --verde-oscuro: #3f625a;
+      --verde-suave: #eaf0ee;
+      --oscuro: #2f3e46;
+      --texto: #263238;
+      --gris: #667085;
+      --fondo: #f5f7f6;
+      --blanco: #ffffff;
+      --borde: #e2e8e5;
+      --sombra: 0 10px 30px rgba(47, 62, 70, 0.07);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--fondo);
+      color: var(--texto);
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* HEADER */
+
+    .site-header {
+      background: var(--oscuro);
+      padding: 17px 20px;
+    }
+
+    .header-inner {
+      max-width: 1080px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .brand {
+      color: var(--blanco);
+      font-family: 'Manrope', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+
+    .header-link {
+      color: rgba(255,255,255,0.85);
+      font-size: 12px;
+      transition: color 0.2s ease;
+    }
+
+    .header-link:hover {
+      color: #ffffff;
+    }
+
+    /* HERO */
+
+    .article-hero {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 55px 22px 30px;
+      text-align: center;
+    }
+
+    .breadcrumb {
+      font-size: 12px;
+      color: var(--gris);
+      margin-bottom: 27px;
+    }
+
+    .breadcrumb a {
+      color: var(--verde);
+    }
+
+    .article-category {
+      display: inline-block;
+      background: var(--verde-suave);
+      color: var(--verde-oscuro);
+      padding: 6px 15px;
+      border-radius: 30px;
+      font-family: 'Manrope', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .article-hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(39px, 6vw, 58px);
+      line-height: 1.08;
+      font-weight: 500;
+      color: var(--oscuro);
+      max-width: 800px;
+      margin: 0 auto 20px;
+    }
+
+    .article-subtitle {
+      font-family: 'Manrope', sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--gris);
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    .title-line {
+      width: 65px;
+      height: 3px;
+      background: var(--verde);
+      margin: 30px auto 0;
+      border-radius: 5px;
+    }
+
+    /* IMAGEN */
+
+    .article-image-container {
+      max-width: 1000px;
+      margin: 25px auto 45px;
+      padding: 0 22px;
+    }
+
+    .article-image {
+      display: block;
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 8px;
+      box-shadow: var(--sombra);
+    }
+
+    /* CONTENIDO */
+
+    .article-content {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 25px 60px;
+    }
+
+    .article-content p {
+      font-size: 15.5px;
+      line-height: 1.95;
+      color: var(--texto);
+      margin-bottom: 23px;
+    }
+
+    .article-content h2 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 21px;
+      font-weight: 600;
+      line-height: 1.4;
+      color: var(--oscuro);
+      margin: 48px 0 20px;
+    }
+
+    .article-content blockquote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 25px;
+      line-height: 1.5;
+      color: var(--verde-oscuro);
+      border-left: 3px solid var(--verde);
+      padding: 8px 0 8px 24px;
+      margin: 35px 0;
+    }
+
+    /* FIRMA */
+
+    .article-author {
+      border-top: 1px solid var(--borde);
+      margin-top: 55px;
+      padding-top: 25px;
+      color: var(--gris);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .article-author strong {
+      display: block;
+      font-family: 'Manrope', sans-serif;
+      color: var(--oscuro);
+      font-size: 15px;
+      margin-bottom: 3px;
+    }
+
+    /* CONTACTO */
+
+    .contact-section {
+      background: var(--verde-suave);
+      padding: 45px 25px;
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .contact-section h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      font-weight: 500;
+      color: var(--oscuro);
+      margin-bottom: 10px;
+    }
+
+    .contact-section p {
+      color: var(--gris);
+      font-size: 14px;
+      max-width: 500px;
+      margin: 0 auto 22px;
+    }
+
+    .contact-button {
+      display: inline-block;
+      background: var(--verde);
+      color: var(--blanco);
+      padding: 12px 24px;
+      border-radius: 5px;
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
+
+    .contact-button:hover {
+      background: var(--verde-oscuro);
+    }
+
+    /* NAVEGACIÓN */
+
+    .article-navigation {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 30px 25px 45px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      font-size: 13px;
+      color: var(--verde-oscuro);
+    }
+
+    .article-navigation a:hover {
+      text-decoration: underline;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: var(--oscuro);
+      color: rgba(255,255,255,0.75);
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    footer strong {
+      display: block;
+      color: var(--blanco);
+      font-family: 'Manrope', sans-serif;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    footer a {
+      color: #c5d8d0;
+    }
+
+    /* WHATSAPP */
+
+    .whatsapp-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: #25d366;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 27px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      z-index: 100;
+      transition: transform 0.2s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.08);
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 600px) {
+
+      .site-header {
+        padding: 15px 18px;
+      }
+
+      .brand {
+        font-size: 13px;
+      }
+
+      .header-link {
+        font-size: 11px;
+      }
+
+      .article-hero {
+        padding: 38px 20px 25px;
+      }
+
+      .article-hero h1 {
+        font-size: 39px;
+      }
+
+      .article-subtitle {
+        font-size: 14px;
+      }
+
+      .article-image-container {
+        padding: 0 15px;
+        margin: 20px auto 35px;
+      }
+
+      .article-image {
+        height: 240px;
+      }
+
+      .article-content {
+        padding: 0 21px 45px;
+      }
+
+      .article-content p {
+        font-size: 14.5px;
+        line-height: 1.9;
+        margin-bottom: 20px;
+      }
+
+      .article-content h2 {
+        font-size: 19px;
+        margin-top: 39px;
+      }
+
+      .article-content blockquote {
+        font-size: 22px;
+        padding-left: 17px;
+      }
+
+      .contact-section {
+        padding: 38px 20px;
+      }
+
+      .contact-section h2 {
+        font-size: 29px;
+      }
+
+      .article-navigation {
+        padding: 25px 20px 35px;
+        font-size: 11px;
+      }
+
+      .whatsapp-float {
+        width: 49px;
+        height: 49px;
+        right: 15px;
+        bottom: 15px;
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">Lic. Diego Valenzuela</a>
+      <a href="blog.html" class="header-link">Volver al blog</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="article-hero">
+
+      <div class="breadcrumb">
+        <a href="index.html">Inicio</a> /
+        <a href="blog.html">Blog</a> /
+        Artículo 9
+      </div>
+
+      <span class="article-category">Duelo y pérdidas</span>
+
+      <h1>Cuando sabemos que alguien va a morir: vivir la despedida antes de la ausencia</h1>
+
+      <p class="article-subtitle">
+        Una reflexión sobre la angustia, la espera y el dolor de acompañar a alguien que está próximo a morir.
+      </p>
+
+      <div class="title-line"></div>
+
+    </section>
+
+    <div class="article-image-container">
+      <img
+        src="imagen-articulo9.png"
+        alt="Imagen simbólica sobre el acompañamiento, la despedida y la ausencia"
+        class="article-image"
+      >
+    </div>
+
+    <article class="article-content">
+
+      <p>
+        Hay situaciones en la vida en las que el futuro deja de presentarse como un territorio abierto de posibilidades y comienza a adquirir una forma que preferiríamos no conocer. Una enfermedad avanzada, un diagnóstico irreversible o el deterioro progresivo de alguien querido pueden enfrentarnos con una certeza difícil de asimilar: esa persona que forma parte de nuestra vida probablemente ya no estará durante mucho tiempo.
+      </p>
+
+      <p>
+        Sin embargo, mientras esa certeza se instala, la persona continúa ahí. Podemos verla, hablarle, acompañarla, tomarle la mano. Todavía existen encuentros, conversaciones y momentos compartidos. Pero algo ha cambiado. La posibilidad de una ausencia futura comienza a hacerse presente incluso antes de que la pérdida ocurra.
+      </p>
+
+      <p>
+        Se produce entonces una experiencia difícil de nombrar: estar con alguien y, al mismo tiempo, comenzar a experimentar su ausencia. La persona sigue formando parte de nuestra realidad cotidiana, pero ya no podemos relacionarnos con ella sin que aparezca, de alguna manera, la conciencia de que ese vínculo tiene un tiempo limitado.
+      </p>
+
+      <p>
+        ¿Cómo se vive cuando sabemos que alguien a quien queremos va a morir? ¿Cómo acompañar sin quedar completamente absorbidos por la angustia de lo que vendrá? ¿Es posible seguir compartiendo el presente cuando una parte de nosotros ya está intentando imaginar la vida después de esa ausencia?
+      </p>
+
+      <h2>Cuando el futuro empieza a doler en el presente</h2>
+
+      <p>
+        Saber que alguien va a morir puede modificar profundamente nuestra relación con el tiempo.
+      </p>
+
+      <p>
+        Los días dejan de ser simplemente días. Cada encuentro puede adquirir un significado especial, cada conversación puede sentirse como una oportunidad que quizás no vuelva a repetirse y los momentos cotidianos pueden quedar atravesados por la conciencia de que tienen un límite.
+      </p>
+
+      <p>
+        El presente comienza a estar ocupado por algo que todavía no sucedió, pero que sabemos que puede suceder. La muerte, aunque todavía no haya ocurrido, empieza a organizar pensamientos, decisiones y expectativas. El futuro irrumpe en el presente y modifica la manera en que lo habitamos.
+      </p>
+
+      <p>
+        A veces aparece la necesidad de aprovechar cada instante. Estar presentes, decir todo aquello que todavía no dijimos, compartir experiencias, resolver asuntos pendientes. Como si existiera la posibilidad de hacer suficiente, de decir suficiente o de estar lo suficientemente cerca para que la despedida resulte menos dolorosa.
+      </p>
+
+      <p>
+        Pero esa exigencia puede convertirse en una carga difícil de sostener.
+      </p>
+
+      <p>
+        No siempre tenemos ganas de conversar. No todos los días podemos mostrarnos disponibles. A veces estamos cansados, necesitamos distraernos o simplemente quisiéramos que la vida recuperara, aunque fuera por unas horas, algo de su normalidad.
+      </p>
+
+      <p>
+        Y entonces puede aparecer la culpa: ¿cómo puedo estar pensando en otra cosa si sé lo que está pasando? ¿Cómo puedo disfrutar de un momento mientras alguien que quiero está atravesando una situación así?
+      </p>
+
+      <p>
+        En estas circunstancias, incluso los momentos de tranquilidad pueden adquirir un carácter extraño. Podemos estar disfrutando de una comida, de una conversación o de una actividad cotidiana y, de pronto, recordar lo que está sucediendo. La alegría queda interrumpida por la angustia, como si disfrutar del presente implicara olvidar, aunque sea momentáneamente, aquello que se aproxima.
+      </p>
+
+      <p>
+        Sin embargo, acompañar a alguien no significa dejar de vivir la propia vida. El cansancio, la necesidad de descansar y los momentos de distracción no son necesariamente expresiones de indiferencia. También forman parte de lo que significa atravesar una situación emocionalmente exigente.
+      </p>
+
+      <h2>La dificultad de aceptar aquello que no podemos cambiar</h2>
+
+      <p>
+        Hay algo particularmente doloroso en estas circunstancias: saber que deseamos profundamente que algo sea diferente y, al mismo tiempo, reconocer que no está en nuestras manos modificarlo.
+      </p>
+
+      <p>
+        Podemos buscar tratamientos, consultar profesionales, acompañar decisiones y hacer todo aquello que esté a nuestro alcance. Pero llega un momento en que nuestras posibilidades encuentran un límite.
+      </p>
+
+      <p>
+        Ese límite no es solamente médico o material. También es un límite frente a nuestra propia capacidad de intervenir en la vida de alguien a quien queremos. Podemos acompañar, cuidar, ofrecer nuestra presencia y procurar aliviar el sufrimiento, pero no podemos ocupar el lugar del otro ni decidir por él el desenlace de su existencia.
+      </p>
+
+      <p>
+        Esta experiencia puede resultar especialmente difícil porque pone en cuestión una expectativa que muchas veces permanece silenciosa: la idea de que, si queremos lo suficiente, si hacemos todo lo necesario o si encontramos la manera correcta de actuar, podremos evitar aquello que tememos.
+      </p>
+
+      <p>
+        Cuando esa expectativa se encuentra con sus propios límites, pueden aparecer la impotencia, el enojo, la desesperación y preguntas para las que no siempre existen respuestas.
+      </p>
+
+      <p>
+        ¿Por qué está pasando esto? ¿Por qué a esta persona? ¿Por qué ahora? ¿Podríamos haber hecho algo diferente?
+      </p>
+
+      <p>
+        A veces, la mente intenta encontrar una explicación o imaginar alternativas que permitan recuperar cierta sensación de control. Pensar qué habría sucedido si hubiéramos actuado de otra manera puede convertirse en una forma de discutir internamente con una realidad que resulta muy difícil de asimilar.
+      </p>
+
+      <p>
+        La búsqueda de explicaciones puede ser también un intento de encontrar un punto desde el cual todavía sea posible intervenir. Si hubiera algo que hicimos mal, quizás podríamos corregirlo. Si existiera una decisión que no tomamos, quizás todavía podríamos tomarla. De esta manera, la culpa puede ofrecer, paradójicamente, una ilusión de control frente a una situación en la que nos sentimos profundamente impotentes.
+      </p>
+
+      <p>
+        Pero reconocer que no podemos controlar el desenlace no significa que dejemos de querer, de cuidar o de hacer todo lo posible.
+      </p>
+
+      <p>
+        Tampoco significa estar de acuerdo con lo que sucede.
+      </p>
+
+      <p>
+        Aceptar que algo puede ser inevitable no equivale a dejar de luchar, abandonar a quien queremos o renunciar a la esperanza. Significa, quizás, comenzar a reconocer los límites de nuestras posibilidades sin convertir esa impotencia en una responsabilidad personal.
+      </p>
+
+      <h2>Estar presente cuando no hay nada que decir</h2>
+
+      <p>
+        Frente al sufrimiento de alguien querido, muchas veces sentimos la necesidad de encontrar las palabras adecuadas. Queremos transmitir tranquilidad, ofrecer esperanza o decir algo que alivie lo que está sucediendo.
+      </p>
+
+      <p>
+        Pero hay situaciones en las que las palabras parecen insuficientes.
+      </p>
+
+      <p>
+        ¿Qué decirle a alguien que sabe que va a morir? ¿Cómo hablar de lo que está pasando sin generar más dolor? ¿Es necesario hablar de la muerte o es mejor evitar el tema?
+      </p>
+
+      <p>
+        No existe una respuesta universal. Cada persona tiene su manera de afrontar lo que está viviendo. Algunas necesitan hablar, preguntar y expresar sus temores. Otras prefieren conservar espacios de silencio, continuar con sus rutinas o no conversar permanentemente sobre la enfermedad.
+      </p>
+
+      <p>
+        También puede ocurrir que quienes rodean a la persona necesiten hablar de la muerte más que ella misma. En ocasiones, la familia intenta anticipar conversaciones, resolver asuntos pendientes o preparar despedidas, mientras que quien atraviesa la enfermedad desea hablar de otras cosas. En otras, sucede exactamente lo contrario: la persona enferma necesita poner en palabras sus preocupaciones, pero quienes la acompañan no encuentran cómo responder.
+      </p>
+
+      <p>
+        Estas diferencias pueden generar desencuentros. No necesariamente porque falte afecto, sino porque cada uno se encuentra intentando tramitar una experiencia que no puede vivirse de la misma manera.
+      </p>
+
+      <p>
+        Acompañar también implica reconocer que no siempre sabemos qué necesita el otro. Que nuestras formas de afrontar el dolor no tienen por qué coincidir y que, en ocasiones, respetar el silencio puede ser tan importante como ofrecer una conversación.
+      </p>
+
+      <p>
+        A veces, estar presente no requiere grandes gestos. Puede ser compartir una comida, mirar una película, conversar sobre cualquier asunto cotidiano o simplemente permanecer cerca.
+      </p>
+
+      <p>
+        No siempre es necesario convertir cada encuentro en una despedida.
+      </p>
+
+      <h2>El dolor de despedirse mientras todavía está presente</h2>
+
+      <p>
+        Una de las experiencias más complejas de este proceso es la sensación de estar perdiendo a alguien antes de que se produzca su muerte.
+      </p>
+
+      <p>
+        En ocasiones, la persona que acompañamos ya no puede hacer las mismas cosas, ha cambiado su manera de relacionarse o atraviesa un deterioro que modifica profundamente la vida compartida.
+      </p>
+
+      <p>
+        Seguimos estando frente a ella, pero algunas de las formas en que la conocíamos comienzan a transformarse.
+      </p>
+
+      <p>
+        Esto puede despertar una tristeza difícil de explicar. No se trata solamente de imaginar su futura ausencia, sino también de experimentar las pequeñas pérdidas que aparecen durante el proceso: actividades que ya no pueden realizarse, conversaciones que se vuelven diferentes, proyectos que quedan suspendidos y formas de encuentro que quizás no regresen.
+      </p>
+
+      <p>
+        La persona está, pero algunas cosas ya no están. Y esa diferencia puede resultar dolorosa.
+      </p>
+
+      <p>
+        En este tiempo pueden convivir sentimientos aparentemente contradictorios. Podemos desear que el sufrimiento termine y, al mismo tiempo, desear desesperadamente que la persona continúe con nosotros. Podemos sentir alivio cuando un día transcurre sin complicaciones y experimentar angustia cuando advertimos que la enfermedad sigue avanzando. Podemos estar agotados por las exigencias del cuidado y sentir culpa por ese mismo agotamiento.
+      </p>
+
+      <p>
+        No hay necesariamente una contradicción que deba resolverse. El afecto no elimina el cansancio, así como el cansancio no anula el afecto.
+      </p>
+
+      <p>
+        Quizás una de las dificultades más importantes sea permitirnos reconocer que podemos sentir cosas diferentes, incluso opuestas, frente a una misma situación. No necesitamos ordenar nuestros sentimientos para que resulten coherentes ni demostrar permanentemente cuánto queremos a alguien.
+      </p>
+
+      <p>
+        El vínculo con una persona no se mide por la intensidad del sufrimiento que somos capaces de experimentar ante su posible pérdida.
+      </p>
+
+      <h2>La persona que queremos y la persona que está por morir</h2>
+
+      <p>
+        Cuando sabemos que alguien va a morir, existe el riesgo de que la enfermedad y su desenlace comiencen a ocupar todo el espacio de la relación.
+      </p>
+
+      <p>
+        Las conversaciones giran alrededor de los síntomas, los tratamientos, los estudios y las novedades médicas. Las visitas quedan organizadas en función de los cuidados y las decisiones se concentran en lo que todavía puede hacerse.
+      </p>
+
+      <p>
+        Poco a poco, puede suceder que dejemos de encontrarnos con esa persona en otros aspectos de su existencia. La enfermedad parece convertirse en el tema central, desplazando su historia, sus intereses, sus deseos, su humor y todo aquello que también la constituye.
+      </p>
+
+      <p>
+        Pero alguien no se reduce a la enfermedad que atraviesa ni a la muerte que se aproxima.
+      </p>
+
+      <p>
+        Todavía hay una historia compartida, una manera particular de hablar, recuerdos, gestos, discusiones y experiencias que no desaparecen porque el futuro se haya vuelto incierto.
+      </p>
+
+      <p>
+        Tal vez sea importante poder seguir encontrándose con esa persona más allá de su condición de enferma. No para negar lo que sucede, sino para que la relación no quede completamente absorbida por aquello que está por terminar.
+      </p>
+
+      <p>
+        A veces, hablar de cualquier otra cosa, recordar una anécdota o compartir una actividad sencilla permite recuperar algo de la singularidad del vínculo. No todo tiene que girar alrededor de la enfermedad. No todo encuentro necesita estar cargado de solemnidad.
+      </p>
+
+      <p>
+        Seguir reconociendo al otro en aquello que lo hace ser quien es también puede ser una forma de acompañarlo.
+      </p>
+
+      <h2>No es necesario estar preparado</h2>
+
+      <p>
+        Quizás una de las ideas más difíciles de aceptar sea que no siempre podemos prepararnos para la muerte de alguien querido.
+      </p>
+
+      <p>
+        Podemos saber que se aproxima, podemos haber recibido explicaciones médicas y podemos incluso haber comenzado a imaginar cómo será la vida después. Pero el conocimiento de lo que va a suceder no elimina necesariamente el impacto emocional de la pérdida.
+      </p>
+
+      <p>
+        Saber que alguien va a morir no significa estar preparado para dejar de verlo, escuchar su voz o compartir la vida cotidiana.
+      </p>
+
+      <p>
+        A veces creemos que anticipar lo que sucederá nos permitirá estar mejor preparados. Imaginamos cómo será el momento, qué sentiremos, cómo reaccionaremos o qué tendremos que hacer después. Sin embargo, hay experiencias que no pueden conocerse por anticipado. Podemos construir representaciones sobre la ausencia, pero no sabemos completamente qué lugar ocupará esa ausencia en nuestra vida hasta que se produzca.
+      </p>
+
+      <p>
+        Por eso, no hay que convertir la despedida en una tarea que deba cumplirse perfectamente. No es necesario tener una última conversación extraordinaria, resolver todos los conflictos ni encontrar un sentido para lo que está sucediendo.
+      </p>
+
+      <p>
+        A veces quedan cosas pendientes. Palabras que no se dijeron, conversaciones que no pudieron tener lugar o situaciones que no encontraron una resolución. Y eso también forma parte de los vínculos humanos.
+      </p>
+
+      <p>
+        No siempre podemos cerrar todas las historias antes de que terminen. Tampoco podemos garantizar que la última conversación sea aquella que hubiéramos querido tener.
+      </p>
+
+      <p>
+        La idea de una despedida perfecta puede convertirse en otra exigencia imposible de satisfacer.
+      </p>
+
+      <h2>Seguir viviendo mientras acompañamos</h2>
+
+      <p>
+        Acompañar a alguien que está próximo a morir puede hacer que nuestra propia vida quede momentáneamente suspendida. Los pensamientos regresan una y otra vez a la enfermedad, a los estudios, a las novedades médicas y a la incertidumbre sobre lo que sucederá.
+      </p>
+
+      <p>
+        El tiempo parece organizarse alrededor de las necesidades de esa persona y de la espera de una noticia. Incluso cuando no estamos físicamente presentes, una parte de nuestra atención permanece allí.
+      </p>
+
+      <p>
+        Sin embargo, quienes acompañan también necesitan ser acompañados.
+      </p>
+
+      <p>
+        Poder hablar con alguien, pedir ayuda, compartir las responsabilidades del cuidado y encontrar momentos de descanso no significa abandonar a la persona querida. Reconocer las propias necesidades no vuelve menos genuino el afecto.
+      </p>
+
+      <p>
+        En ocasiones, continuar con algunas actividades cotidianas puede ser una manera de sostenerse emocionalmente en medio de una experiencia que transforma profundamente la vida.
+      </p>
+
+      <p>
+        No se trata de distraerse para negar lo que sucede, sino de encontrar espacios donde la existencia no quede reducida exclusivamente a la enfermedad y a la espera de la muerte.
+      </p>
+
+      <p>
+        Porque hay algo que también necesita ser preservado: la posibilidad de seguir teniendo una vida propia mientras acompañamos la vida de alguien más.
+      </p>
+
+      <h2>Cuando todavía hay tiempo</h2>
+
+      <p>
+        Saber que alguien va a morir nos enfrenta con una de las experiencias más difíciles de la existencia: reconocer que hay situaciones que no podemos revertir, por más que lo deseemos.
+      </p>
+
+      <p>
+        La proximidad de una pérdida puede modificar nuestra relación con esa persona, con el tiempo y con nosotros mismos. Nos confronta con la fragilidad de los vínculos, con la imposibilidad de controlar determinados acontecimientos y con la incertidumbre de aquello que todavía no ocurrió.
+      </p>
+
+      <p>
+        Pero mientras esa persona continúa con nosotros, todavía existe un vínculo. Puede haber conversaciones, silencios, gestos de afecto, desacuerdos y momentos compartidos. No es necesario que todos ellos tengan un significado especial ni que cada encuentro se transforme en una despedida.
+      </p>
+
+      <p>
+        Quizás se trate, simplemente, de poder estar allí, de la manera en que cada uno pueda hacerlo, sin exigirse una fortaleza permanente ni intentar controlar aquello que escapa a sus posibilidades.
+      </p>
+
+      <p>
+        No sabemos exactamente cómo será la ausencia ni podemos anticipar completamente lo que vendrá después. Pero tampoco necesitamos vivir permanentemente en ese futuro.
+      </p>
+
+      <p>
+        Porque, aunque sepamos que el tiempo compartido tiene un límite, todavía hay un presente que puede ser habitado.
+      </p>
+
+      <p>
+        Y quizás una de las tareas más difíciles sea esa: aprender a estar con alguien mientras sabemos que algún día tendremos que aprender a vivir sin su presencia.
+      </p>
+
+      <div class="article-author">
+        <strong>Lic. Diego Valenzuela</strong>
+        Psicólogo · Psicoanálisis
+
+        <br>
+        Atención psicológica online.
+      </div>
+
+    </article>
+
+    <section class="contact-section">
+
+      <h2>¿Necesitás un espacio para hablar?</h2>
+
+      <p>
+        A veces, atravesar determinadas experiencias requiere encontrar un espacio donde poder poner en palabras aquello que nos sucede.
+      </p>
+
+      <a
+        href="https://wa.me/5491144400733"
+        class="contact-button"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Consultar por atención psicológica
+      </a>
+
+    </section>
+
+    <nav class="article-navigation">
+
+      <a href="blog.html">← Volver al blog</a>
+
+      <a href="index.html">Ir a la página principal →</a>
+
+    </nav>
+
+  </main>
+
+  <footer>
+
+    <strong>Lic. Diego Valenzuela</strong>
+
+    Psicólogo · Psicoanálisis · Atención online
+
+    <br><br>
+
+    <a
+      href="https://www.instagram.com/lic.diegovalenzuela/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Instagram: @lic.diegovalenzuela
+    </a>
+
+    <br><br>
+
+    © 2026 · Todos los derechos reservados.
+
+  </footer>
+
+  <a
+    href="https://wa.me/5491144400733"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp"
+  >
+    ☎
+  </a>
+
+</body>
+</html>
